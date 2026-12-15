@@ -1,0 +1,14 @@
+node_modules/
+dist/
+client/dist/
+server/dist/
+server/data/
+**/data/
+**/uploads/*
+*.tsbuildinfo
+eng.traineddata
+server/uploads/*
+!server/uploads/.gitkeep
+.env
+.DS_Store
+npm-debug.log*
